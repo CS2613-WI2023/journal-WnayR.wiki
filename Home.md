@@ -63,5 +63,32 @@ Commenting is very similar to Java
     a multiline comment
     */
 
-###<ins>Data Structures and Libraries:</ins>
+###### <ins>Output/Input</ins>
 
+Standard Output Example
+
+    console.log("Hello, I am being output");
+
+Input Example(using prompt-sync)
+
+    const passage = prompt("Input a passage: "); //message is printed then user is prompted for input
+
+So if the user enters "Hello World", passage will be equal to "Hello World"
+
+### <ins>Data Structures and Libraries:</ins>
+
+###### <ins>Arrays</ins>
+
+There are multiple different ways to declare an array in JavaScript
+
+    const colors = ["Blue", "Yellow", "Red"];
+
+    let numbers = [];
+    numbers.push(1);
+    numbers.push(2);
+    numbers.push(3);
+
+Accessing Array Elements
+
+    const colors = ["Blue", "Yellow", "Red"];
+    console.log
