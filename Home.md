@@ -53,6 +53,11 @@ Also, note that the toString method must be declared __outside__ of the class br
     Employee.prototype.toString = function() {
         return "Employee Info";
     }
+
+To print the toString we have to concatenate an empty string with it 
+
+    employee E;
+    console.log("" + E); //prints employee info
 ###### <ins>Commenting</ins>
 
 Commenting is very similar to Java
@@ -83,7 +88,7 @@ There are multiple different ways to declare an array in JavaScript
 
     const colors = ["Blue", "Yellow", "Red"];
 
-    let numbers = [];
+    let numbers = []; //declare an empty array and then add elements dynamically
     numbers.push(1);
     numbers.push(2);
     numbers.push(3);
@@ -91,4 +96,6 @@ There are multiple different ways to declare an array in JavaScript
 Accessing Array Elements
 
     const colors = ["Blue", "Yellow", "Red"];
-    console.log
+    console.log(colors[0]); //Blue
+
+Usefull array functions
