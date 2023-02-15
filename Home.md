@@ -1,7 +1,7 @@
 # Welcome to Ryan's wiki!
 
 # __JavaScript__
-###<ins>Syntax and Semantics:</ins>
+### <ins>Syntax and Semantics:</ins>
 
 ###### <ins>Variables </ins>
 
