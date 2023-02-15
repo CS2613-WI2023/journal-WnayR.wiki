@@ -1,7 +1,7 @@
 # Welcome to Ryan's wiki!
 
-### __JavaScript__
-<ins>Syntax and Semantics:</ins>
+# __JavaScript__
+###<ins>Syntax and Semantics:</ins>
 
 ###### <ins>Variables </ins>
 
@@ -63,5 +63,5 @@ Commenting is very similar to Java
     a multiline comment
     */
 
-<ins>Data Structures and Libraries:</ins>
+###<ins>Data Structures and Libraries:</ins>
 
