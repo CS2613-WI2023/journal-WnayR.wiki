@@ -2,6 +2,9 @@
 
 ### __JavaScript__
 <ins>Syntax and Semantics:</ins>
+
+###### <ins>Variables </ins>
+
 There are many different ways to declare variables within JS.
 
     i = 0;
@@ -18,3 +21,31 @@ let - Creates a variable that can be changed and is limited to the scope of a bl
 var - Creates a variable that can be changed and is limited to the function it is declared(or globally if not in any function).
 
 It is also not required to specify the variable type of any declared variable as the variable will assume the type of whatever value it is passed.
+
+###### <ins>Functions</ins>
+
+    function Translate(input, lan) {
+        return translatedText;
+    }
+
+Functions in JavaScript must all begin with the 'function' identifier. No return type needs to be specified just like for variables.
+
+###### <ins>Classes</ins>
+
+    class Horse {
+        constructor(name, age, costToRent, saddle) {
+            this.name = name;
+            this.age = age;
+            this.costToRent = costToRent;
+            this.saddle = saddle;
+        }
+
+        getName() {
+            return this.name;
+        }
+    }
+
+Classes in JavaScript are slightly different than in Java. 
++ A separate constructor function must be declared for initializing 
++ All methods relating to the function must be within the {} curly braces for the class.
++ All references to object variables must be prefixed with "this." 
