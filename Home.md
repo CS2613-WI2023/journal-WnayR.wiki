@@ -164,3 +164,12 @@ Defining a function with the keyword 'async' allows you to use the await functio
 ### Under the Hood:  
 
 JavaScript is unique in the fact that it is an interpreted language, not a compiled language. The syntax is fairly similar to Java and C++, however, instead of using a compiler like those languages, it instead is interpreted through a browser and is then run. This makes JavaScript a scripting language that uses programming language elements. Its similar syntax to Java and C++ combined with its usability with any standard web browser make it stand out among other atypical scripting or programming languages. Since it is primarily a scripting language this gives it access to use thousands of 3rd party or browser API's that allow you to integrate a vast supply of different features.
+
+###### <ins>References</ins>
+
++ https://www.w3schools.com/js/js_variables.asp
++ https://www.w3schools.com/js/js_arrays.asp
++ https://www.w3schools.com/js/js_strings.asp
++ https://www.w3schools.com/js/js_asynchronous.asp
++ https://kinsta.com/blog/javascript-libraries/
++ https://developer.mozilla.org/en-US/docs/Learn/JavaScript/First_steps/What_is_JavaScript
