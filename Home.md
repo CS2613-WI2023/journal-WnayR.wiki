@@ -98,4 +98,16 @@ Accessing Array Elements
     const colors = ["Blue", "Yellow", "Red"];
     console.log(colors[0]); //Blue
 
-Usefull array functions
+Useful Array Functions
+
+    colors.length //returns number of elements in array
+    colors.sort() //sorts the array based on numeric value or passed in algorithm
+    colors.includes("Green") //false, checks to see if element is in array
+
+###### <ins>Strings to Arrays</ins>
+
+Any String can be turned into an array of strings using the Split() function.
+
+    s = "Hello my name is Ryan."
+    splittedS = s.split(" "); //split the string based on a delimiter such as " ", "\n", ",", "/(\s+)/"(split on any whitespace)
+
