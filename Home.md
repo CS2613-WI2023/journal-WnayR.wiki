@@ -110,4 +110,17 @@ Any String can be turned into an array of strings using the Split() function.
 
     s = "Hello my name is Ryan."
     splittedS = s.split(" "); //split the string based on a delimiter such as " ", "\n", ",", "/(\s+)/"(split on any whitespace)
+    splittedS == ["Hello", "my", "name", "is", Ryan."]
 
+##### <ins>Libraries</ins>
+
+Common JavaScript Libraries
+
++jQuery library.
++React library.
++D3.js library.
++Underscore library.
++Lodash library.
++Algolia Places library.
+
+### <ins>Supported Paradigms:</ins>
