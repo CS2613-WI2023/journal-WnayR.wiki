@@ -124,3 +124,40 @@ Common JavaScript Libraries
 +Algolia Places library.
 
 ### <ins>Supported Paradigms:</ins>
+
+##### <ins>Object-Oriented Programming</ins>
+
+JavaScript fully supports object-oriented programming. Classes can be created and used as objects within other classes that each have their own variables and methods.
+
+##### <ins>Inheritance</ins>
+
+As an extension to object-oriented programming, JavaScript allows you to inherit parent classes into child classes that use the variables and methods of the parent.
+
+    class Horse {
+    constructor(name, age, costToRent, saddle) {
+        this.name = name;
+        this.age = age;
+        this.costToRent = costToRent;
+        this.saddle = saddle;
+    }
+
+    class RaceHorse extends Horse {
+    constructor(name, age, costToRent, saddle) {
+        super(name, age, costToRent, saddle);
+        this.racesWon = 0;
+    }
+
+##### <ins>Inheritance</ins>
+
+JavaScript has multiple functions that allow you to execute code in a pre-specified order rather than typical line-by-line programming.
+
+    async function Haircut(name, duration) {
+
+        let promise = new Promise()
+
+        let result = await promise;
+
+    }
+
+Defining a function with the keyword 'async' allows you to use the await function on created promises where you can specify when you want the code to be executed.
+
