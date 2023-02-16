@@ -161,6 +161,10 @@ JavaScript has multiple functions that allow you to execute code in a pre-specif
 
 Defining a function with the keyword 'async' allows you to use the await function on created promises where you can specify when you want the code to be executed.
 
+##### <ins>Functional Programming</ins>
+
+JavaScript is able to adequately utilize functional programming like any other programming language. It is very simple to organize your code into a series of functions that you can pass in parameters to. These parameters can then be used to return variables created by the function, recurse through the function or call other functions within the first function call.
+
 ### Under the Hood:  
 
 JavaScript is unique in the fact that it is an interpreted language, not a compiled language. The syntax is fairly similar to Java and C++, however, instead of using a compiler like those languages, it instead is interpreted through a browser and is then run. This makes JavaScript a scripting language that uses programming language elements. Its similar syntax to Java and C++ combined with its usability with any standard web browser make it stand out among other atypical scripting or programming languages. Since it is primarily a scripting language this gives it access to use thousands of 3rd party or browser API's that allow you to integrate a vast supply of different features.
