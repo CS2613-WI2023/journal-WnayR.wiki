@@ -76,6 +76,8 @@ Standard Output Example
 
 Input Example(using prompt-sync)
 
+    const prompt = require("prompt-sync")({ sigint: true});
+
     const passage = prompt("Input a passage: "); //message is printed then user is prompted for input
 
 So if the user enters "Hello World", passage will be equal to "Hello World"
