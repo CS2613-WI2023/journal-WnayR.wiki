@@ -84,6 +84,17 @@ So if the user enters "Hello World", passage will be equal to "Hello World"
 
 ### Data Structures and Libraries:
 
+###### <ins>Primitive Data Types</ins>
+
++ Boolean
+    - Standard true/false
++ Number
+    - Similar to floating point from other languages, can be formatted using .toFixed(# of decimal places)
++ BigInt
+    - Created by adding an 'n' postfix to a number, can only store integers values but to a very high range
++ String
+    - JavaScript strings are immutable, can only modify using the (+) operator or concat()
+
 ###### <ins>Arrays</ins>
 
 There are multiple different ways to declare an array in JavaScript
