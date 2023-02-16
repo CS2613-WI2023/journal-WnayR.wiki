@@ -116,12 +116,12 @@ Any String can be turned into an array of strings using the Split() function.
 
 Common JavaScript Libraries
 
-+jQuery library.
-+React library.
-+D3.js library.
-+Underscore library.
-+Lodash library.
-+Algolia Places library.
++ jQuery library
++ React library
++ D3.js library
++ Underscore library
++ Lodash library
++ Algolia Places library
 
 ### <ins>Supported Paradigms:</ins>
 
@@ -147,7 +147,7 @@ As an extension to object-oriented programming, JavaScript allows you to inherit
         this.racesWon = 0;
     }
 
-##### <ins>Inheritance</ins>
+##### <ins>Asynchronous Programming</ins>
 
 JavaScript has multiple functions that allow you to execute code in a pre-specified order rather than typical line-by-line programming.
 
