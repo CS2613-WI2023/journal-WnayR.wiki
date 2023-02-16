@@ -1,7 +1,7 @@
 # Welcome to Ryan's wiki!
 
 # __JavaScript__
-### <ins>Syntax and Semantics:</ins>
+### Syntax and Semantics:
 
 ###### <ins>Variables </ins>
 
@@ -80,7 +80,7 @@ Input Example(using prompt-sync)
 
 So if the user enters "Hello World", passage will be equal to "Hello World"
 
-### <ins>Data Structures and Libraries:</ins>
+### Data Structures and Libraries:
 
 ###### <ins>Arrays</ins>
 
@@ -123,7 +123,7 @@ Common JavaScript Libraries
 + Lodash library
 + Algolia Places library
 
-### <ins>Supported Paradigms:</ins>
+### Supported Paradigms:
 
 ##### <ins>Object-Oriented Programming</ins>
 
