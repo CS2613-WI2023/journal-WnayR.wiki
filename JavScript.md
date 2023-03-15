@@ -1,5 +1,3 @@
-# Welcome to Ryan's wiki!
-
 # __JavaScript__
 ### Syntax and Semantics:
 
