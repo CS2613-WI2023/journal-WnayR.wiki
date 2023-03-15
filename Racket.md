@@ -2,4 +2,11 @@
 
 ### Syntax and Semantics:
 
-###### <ins>Variables </ins>
+###### <ins>Datatypes </ins>
+
+The main datatypes in Racket consist of:
+
++ Number
++ Boolean
++ String
++ Char
