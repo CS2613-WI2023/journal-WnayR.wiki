@@ -1,3 +1,5 @@
 # Racket
 
-### Syntax and Semantics
+### Syntax and Semantics:
+
+###### <ins>Variables </ins>
