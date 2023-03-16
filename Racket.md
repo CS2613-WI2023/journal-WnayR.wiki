@@ -44,3 +44,4 @@ A function is called by:
 
     (function_name value1 value2)
 
+All functions must begin with the "define" keyword there is no return statement or return type for each function. Instead, the returned value is result of the last statement executed in the function before the function finishes.
