@@ -46,7 +46,7 @@ A function is called by:
 
 All functions must begin with the "define" keyword there is no return statement or return type for each function. Instead, the returned value is the result of the last statement executed in the function before the function finishes.
 
-### Syntax and Semantics:
+### Data Structures and Libraries:
 
 ###### <ins>Lists</ins>
 
