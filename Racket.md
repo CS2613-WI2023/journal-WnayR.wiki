@@ -84,9 +84,11 @@ Keyword "cond" must be used for multiple related if statements
         [(empty? list) #f]
         [(else (do something))])) 
 
+https://docs.racket-lang.org/reference/if.html
+
 ###### <ins>Loops</ins>    
 
-There is no support for loops in the base version of racket, however, one can be made using recursion instead.
+There is no support for loops in the base version of Racket, however, one can be made using recursion instead.
 
     (define (loop i)
         (cond
@@ -112,3 +114,10 @@ https://beautifulracket.com/appendix/why-lop-why-racket.html
 If using the Racket/class library Racket can be used as a full Object Oriented Language. Objects can be created that can have their own methods just like any other Object Oriented Language. There is also full support for inheritance, overriding, and augmenting making Racket suitable for just about any Object Oriented Program.
 
 https://docs.racket-lang.org/reference/mzlib_class.html
+
+### Under The Hood
+
+### Reflection
+
+Racket's confusing syntax to beginners can make it seem daunting and confusing compared to most modern programming languages that all follow somewhat similar standards in comparison. This can easily make Racket seem like an inferior programming language if you only focus on these aspects rather than the other features that it offers. It is very simple in its execution which makes it very precise, low demanding, and most importantly, very easy to expand on. Putting a lot of time into becoming an experienced Racket developer has many benefits in the long term due to its Language Oriented Paradigm. Being able to create sub-languages leaves endless possibilities for the language and stands out as its greatest strength among most modern languages that have a set number of actions available to them.
+
