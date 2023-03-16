@@ -52,6 +52,25 @@ A function is called by:
 
 All functions must begin with the "define" keyword there is no return statement or return type for each function. Instead, the returned value is the result of the last statement executed in the function before the function finishes.
 
+###### <ins>Input/Output</ins>
+
+Default output can be displayed in a number of ways including 
+
+    (display "Hello World") 
+    (write "Hello World")
+    (print "Hello World")
+
+File Input and Output can be done simply by using the file name in the same directory as the program
+
+    (open-output-file "output")
+    (open-input-file "input")
+
+You can also call a variety of functions on input to pre-organize the data while receiving it 
+
+    (file->lines "input.txt") ;stores each line as a string and stores the strings in a list  
+
+https://docs.racket-lang.org/guide/i_o.html
+
 ### Data Structures and Libraries:
 
 ###### <ins>Lists</ins>
