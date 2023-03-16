@@ -64,6 +64,18 @@ List functions:
     (list-ref list 3) = 3 ;returns value at index in list
     (append list (list 5 6) = '(1 2 3 4 5 6) ;adds values to end of list
 
+###### <ins>Conditionals</ins>
+
+Basic if statement:
+
+    (if (statement is true)) execute code
+
+Keyword "cond" must be used for multiple related if statements
+
+    (cond 
+        [(empty? list) #f]
+        [(else (do something))])) 
+
 ###### <ins>Loops</ins>    
 
 There is no support for loops in the base version of racket, however, one can be made using recursion instead.
