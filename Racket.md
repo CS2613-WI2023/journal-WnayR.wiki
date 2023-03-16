@@ -115,8 +115,6 @@ If using the Racket/class library Racket can be used as a full Object Oriented L
 
 https://docs.racket-lang.org/reference/mzlib_class.html
 
-### Under The Hood
-
 ### Reflection
 
 Racket's confusing syntax to beginners can make it seem daunting and confusing compared to most modern programming languages that all follow somewhat similar standards in comparison. This can easily make Racket seem like an inferior programming language if you only focus on these aspects rather than the other features that it offers. It is very simple in its execution which makes it very precise, low demanding, and most importantly, very easy to expand on. Putting a lot of time into becoming an experienced Racket developer has many benefits in the long term due to its Language Oriented Paradigm. Being able to create sub-languages leaves endless possibilities for the language and stands out as its greatest strength among most modern languages that have a set number of actions available to them.
