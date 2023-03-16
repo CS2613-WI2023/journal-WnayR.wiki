@@ -32,7 +32,7 @@ https://learnxinyminutes.com/docs/racket/
 
 Strings function similarly to most other languages where they can be treated as a list of chars and various operations can be performed on them.
 
-+ (string-ref "Hello" 0) = H
++ (string-ref "Hello" 0) = H ;returns char at index
 + (string-append "Hello" "World" = "Hello World"
 + (string=? "Hello" "Hello") = #t
 + (string=? "Hello" "World") = #f
