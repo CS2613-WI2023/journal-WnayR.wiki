@@ -114,7 +114,9 @@ There is no support for loops in the base version of Racket, however, one can be
         [if (= i 10) empty]
         [else (perform action) (loop (+ i 1))]))
 
+###### <ins>Libraries </ins>
 
+https://docs.racket-lang.org/reference/collects.html This page goes over most of the information regarding collections and libraries.
 
 ### Supported Paradigms
 
