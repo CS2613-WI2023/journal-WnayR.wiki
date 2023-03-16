@@ -17,9 +17,23 @@ Arithmetic is formatted like [(operator) x y] = x (operator) y
 
 Examples:
 
-+ Addition (+ 10 5) = 15
-+ Subtraction (- 10 5) = 5
-+ Multiplication (* 10 5) = 50
-+ Division (/ 10 5) = 2
-+ Exponent (expt 10 5) = 100,000
-+ Modulo (modulo 10 5) = 0
++ Addition: (+ 10 5) = 15
++ Subtraction: (- 10 5) = 5
++ Multiplication: (* 10 5) = 50
++ Division: (/ 10 5) = 2
++ Exponent: (expt 10 5) = 100,000
++ Modulo: (modulo 10 5) = 0
+
+###### <ins>Strings </ins>
+
+Strings function similarly to most other languages where they can be treated as a list of chars and various operations can be performed on them.
+
++ (string-ref "Hello" 0) = H
++ (string-append "Hello" "World" = "Hello World"
++ (string=? "Hello" "Hello") = #t
++ (string=? "Hello" "World") = #f
+
+###### <ins>Functions</ins>
+
+
+
