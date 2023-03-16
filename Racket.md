@@ -65,3 +65,11 @@ List functions:
     (append list (list 5 6) = '(1 2 3 4 5 6) ;adds values to end of list
     
 ### Supported Paradigms
+
+###### <ins>Functional Programming</ins>
+
+Racket is able to support all the elements of functional programming despite how simple it initially seems. Functions supported multiple parameters and can accept lists as parameters. Functions are able to return any type of values and functions can be used as parameters of other functions to be able to any type of recursion. 
+
+###### <ins>Language Oriented Programming</ins>
+
+Racket allows programmers to add sub-languages to the existing Racket language. This allows Racket to be very easy to extend where developers can create their own features for the racket architecture. This allows Racket to be the best in class for designing languages that correspond to the developer's needs while keeping precision and minimum notation.
