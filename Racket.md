@@ -35,5 +35,12 @@ Strings function similarly to most other languages where they can be treated as 
 
 ###### <ins>Functions</ins>
 
+Racket functions are formatted as:
 
+    (define (function_name parameter1 parameter2)
+        (function body))
+
+A function is called by:
+
+    (function_name value1 value2)
 
