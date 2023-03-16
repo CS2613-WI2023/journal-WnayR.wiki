@@ -34,7 +34,7 @@ Strings function similarly to most other languages where they can be treated as 
 
 + (string-ref "Hello" 0) = H ;returns char at index
 + (string-append "Hello" "World" = "Hello World"
-+ (string=? "Hello" "Hello") = #t
++ (string=? "Hello" "Hello") = #t ;checks if strings are equal
 + (string=? "Hello" "World") = #f
 
 https://docs.racket-lang.org/reference/strings.html
