@@ -11,6 +11,8 @@ The main datatypes in Racket consist of:
 + Char - Single character
 + String - Array of characters
 
+https://docs.racket-lang.org/plait/Types.html#%28form._%28%28lib._plait%2Fmain..rkt%29._.Symbol%29%29
+
 ###### <ins>Number Arithmetic </ins>
 
 Arithmetic is formatted like [(operator) x y] = x (operator) y
@@ -24,6 +26,8 @@ Examples:
 + Exponent: (expt 10 5) = 100,000
 + Modulo: (modulo 10 5) = 0
 
+https://learnxinyminutes.com/docs/racket/
+
 ###### <ins>Strings </ins>
 
 Strings function similarly to most other languages where they can be treated as a list of chars and various operations can be performed on them.
@@ -32,6 +36,8 @@ Strings function similarly to most other languages where they can be treated as 
 + (string-append "Hello" "World" = "Hello World"
 + (string=? "Hello" "Hello") = #t
 + (string=? "Hello" "World") = #f
+
+https://docs.racket-lang.org/reference/strings.html
 
 ###### <ins>Functions</ins>
 
@@ -63,6 +69,8 @@ List functions:
     (length list) = 4 ;returns length of list
     (list-ref list 3) = 3 ;returns value at index in list
     (append list (list 5 6) = '(1 2 3 4 5 6) ;adds values to end of list
+
+https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Fprivate%2Fbase..rkt%29._member%29%29
 
 ###### <ins>Conditionals</ins>
 
