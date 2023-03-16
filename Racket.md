@@ -136,7 +136,14 @@ If using the Racket/class library Racket can be used as a full Object Oriented L
 
 https://docs.racket-lang.org/reference/mzlib_class.html
 
+### Under The Hood
+
+Racket is a concise programming language that has a bare-bones style which makes it very efficient. Racket uses a compiler that transforms it into bytecode which is then turned into machine code when it runs. Racket gives the user direct access to memory if they wish with various malloc functions built into the language. The main draw of Racket is its Language Oriented Programming paradigm which allows users to create their own sub-languages and expand on the language in various ways.
+
+https://docs.racket-lang.org/inside/im_memoryalloc.html
+https://beautifulracket.com/appendix/why-lop-why-racket.html
+
 ### Reflection
 
-Racket's confusing syntax to beginners can make it seem daunting and confusing compared to most modern programming languages that all follow somewhat similar standards in comparison. This can easily make Racket seem like an inferior programming language if you only focus on these aspects rather than the other features that it offers. It is very simple in its execution which makes it very precise, low demanding, and most importantly, very easy to expand on. Putting a lot of time into becoming an experienced Racket developer has many benefits in the long term due to its Language Oriented Paradigm. Being able to create sub-languages leaves endless possibilities for the language and stands out as its greatest strength among most modern languages that have a set number of actions available to them.
+Racket's confusing syntax to beginners can make it seem daunting and confusing compared to most modern programming languages that all follow somewhat similar standards in comparison. This can easily make Racket seem like an inferior dated programming language if you only focus on these aspects rather than the other features that it offers. It is very simple in its execution which makes it very precise, low demanding, and most importantly, very easy to expand on. Putting a lot of time into becoming an experienced Racket developer has many benefits in the long term due to its Language Oriented Paradigm. Being able to create sub-languages leaves endless possibilities for the language and stands out as its greatest strength among most modern languages that have a set number of actions available to them.
 
