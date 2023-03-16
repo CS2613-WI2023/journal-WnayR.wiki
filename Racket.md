@@ -64,4 +64,4 @@ List functions:
     (list-ref list 3) = 3 ;returns value at index in list
     (append list (list 5 6) = '(1 2 3 4 5 6) ;adds values to end of list
     
-
+### Supported Paradigms
