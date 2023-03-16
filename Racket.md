@@ -73,3 +73,11 @@ Racket is able to support all the elements of functional programming despite how
 ###### <ins>Language Oriented Programming</ins>
 
 Racket allows programmers to add sub-languages to the existing Racket language. This allows Racket to be very easy to extend where developers can create their own features for the racket architecture. This allows Racket to be the best in class for designing languages that correspond to the developer's needs while keeping precision and minimum notation.
+
+https://beautifulracket.com/appendix/why-lop-why-racket.html
+
+###### <ins>Object Oriented Programming</ins>
+
+If using the Racket/class library Racket can be used as a full Object Oriented Language. Objects can be created that can have their own methods just like any other Object Oriented Language. There is also full support for inheritance, overriding, and augmenting making Racket suitable for just about any Object Oriented Program.
+
+https://docs.racket-lang.org/reference/mzlib_class.html
