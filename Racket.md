@@ -44,4 +44,24 @@ A function is called by:
 
     (function_name value1 value2)
 
-All functions must begin with the "define" keyword there is no return statement or return type for each function. Instead, the returned value is result of the last statement executed in the function before the function finishes.
+All functions must begin with the "define" keyword there is no return statement or return type for each function. Instead, the returned value is the result of the last statement executed in the function before the function finishes.
+
+### Syntax and Semantics:
+
+###### <ins>Lists</ins>
+
+Lists are the primary way of storing multiple values within Racket. 
+
+List creation:
+
+    (List 1 2 3 4) = '(1 2 3 4)
+
+List functions:
+
+    (first list) = 1 ;returns first item in list
+    (rest list) = '(2 3 4) ;returns all items in the list besides the first 
+    (length list) = 4 ;returns length of list
+    (list-ref list 3) = 3 ;returns value at index in list
+    (append list (list 5 6) = '(1 2 3 4 5 6) ;adds values to end of list
+    
+
