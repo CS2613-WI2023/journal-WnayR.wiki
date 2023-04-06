@@ -140,10 +140,18 @@ disp(a(i)); %Display every element in a
 end
 ```
 
+https://www.tutorialspoint.com/matlab/matlab_loops.htm
+
 ###### <ins>Plots </ins>
 
 Matlab has many graph functions that allow you to plot values on multiple figures which can each contain multiple different plots.
 
 ```Matlab
 
+plot(x,y);
+title('My Graph');
+xlabel('My X axis');
+ylabel('My y axis');
+lines = ['My Line'];
+legend(lines);
 ```
