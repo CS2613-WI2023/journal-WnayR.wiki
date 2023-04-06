@@ -40,6 +40,32 @@ function avg = calcAvg(x)
 end
 
 ```
+https://www.mathworks.com/help/matlab/ref/function.html
 
 ###### <ins>Input/Output </ins>
 
+In Matlab, any statement can be a display statement by not adding a semicolon.
+
+```Matlab
+a = 5;
+a %Output:5
+
+```
+
+However, it's good practice to use an output function such as disp().
+
+```Matlab
+a = 5;
+disp(a); %Output:5
+
+
+```
+
+Files can be read using multiple different functions.
+
+```Matlab
+fread('file'); %Standard read full file as text
+readaslines('file'); %Turns each file line into a matrix element of strings.
+readtable('file.csv'); %Turns csv/xls file into a table object. Uses first row as identifiers as default and makes data into table object.
+
+```
