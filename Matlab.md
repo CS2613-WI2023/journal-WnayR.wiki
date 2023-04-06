@@ -125,4 +125,5 @@ a(index) = []; %Remove element from array
 ```
 
 https://www.tutorialspoint.com/matlab/matlab_vectors.htm
+
 https://www.tutorialspoint.com/matlab/matlab_matrics.htm
