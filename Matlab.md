@@ -1,4 +1,4 @@
-### Syntax and Semantics:
+### Syntax and Semantics
 
 ###### <ins>Datatypes </ins>
 
@@ -89,7 +89,7 @@ else
 end
 ```
 
-### Data Structures and Libraries:
+### Data Structures and Libraries
 
 ###### <ins>Matrices </ins>
 
@@ -157,3 +157,5 @@ legend(lines);
 ```
 
 https://www.mathworks.com/help/matlab/ref/plot.html
+
+### Supported Paradigms
