@@ -135,7 +135,15 @@ Loops in Matlab must begin with the keyword "for" or "while" and end with the ke
 ```Matlab
 for i=1:size(a)
 
-disp(a(i)): %Display every element in a
+disp(a(i)); %Display every element in a
 
 end
+```
+
+###### <ins>Plots </ins>
+
+Matlab has many graph functions that allow you to plot values on multiple figures which can each contain multiple different plots.
+
+```Matlab
+
 ```
