@@ -103,6 +103,8 @@ disp(a(2)); %2
 a = [ 1 2 3 4 5; 2 3 4 5 6; 3 4 5 6 7; 4 5 6 7 8]; %Create 4x5 Matrix
 disp(a(2,5)); %6
 
+a = double.empty(); %Creates empty matrix with type double
+
 ```
 
 If you want to access all elements of a row or column use the symbol ":".
