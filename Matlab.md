@@ -155,3 +155,5 @@ ylabel('My y axis');
 lines = ['My Line'];
 legend(lines);
 ```
+
+https://www.mathworks.com/help/matlab/ref/plot.html
