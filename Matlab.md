@@ -8,4 +8,24 @@
 + char - Typical char, denaoed by ' '.
 + String - Typical string, denoted by " ".
 
+https://www.tutorialspoint.com/matlab/matlab_data_types.htm
+
+###### <ins>Operators </ins>
+
+Arithmetic:
+
++ Addition: A + B
++ Subtraction: A - B
++ Multiplication: A * B
++ Division: A / B
++ Power; A^B
++ Matrix transpose: A'
+
+Comparison:
+
++ </> less than/greater than
++ == Equal to
++ ~= Not equal
+
+https://www.tutorialspoint.com/matlab/matlab_operators.htm
 
