@@ -112,3 +112,15 @@ a = [ 1 2 3 4 5; 2 3 4 5 6; 3 4 5 6 7; 4 5 6 7 8];
 disp(a(:,4); %4,5,6,7
 
 ```
+
+Some useful matrix functions:
+
+```Matlab
+size(a); %Number of elements in a
+unique(a); %Returns the array without duplicates
+a(index) = []; %Remove element from array
+
+```
+
+https://www.tutorialspoint.com/matlab/matlab_vectors.htm
+https://www.tutorialspoint.com/matlab/matlab_matrics.htm
