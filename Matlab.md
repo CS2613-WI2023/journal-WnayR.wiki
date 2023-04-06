@@ -127,3 +127,15 @@ a(index) = []; %Remove element from array
 https://www.tutorialspoint.com/matlab/matlab_vectors.htm
 
 https://www.tutorialspoint.com/matlab/matlab_matrics.htm
+
+###### <ins>Loops </ins>
+
+Loops in Matlab must begin with the keyword "for" or "while" and end with the keyword "end". For loops can begin with an integer declaration and can have their max value set using a ":".
+
+```Matlab
+for i=1:size(a)
+
+disp(a(i)): %Display every element in a
+
+end
+```
