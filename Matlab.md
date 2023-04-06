@@ -33,11 +33,13 @@ https://www.tutorialspoint.com/matlab/matlab_operators.htm
 
 Functions in Matlab are declared with the "Function" keyword and must have an "end" keyword after their last line.
 
-```css
+```Matlab
 
 function avg = calcAvg(x)
     avg = sum(x(:))/nume1(x);
 end
 
-
 ```
+
+###### <ins>Input/Output </ins>
+
