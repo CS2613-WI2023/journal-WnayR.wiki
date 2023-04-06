@@ -66,6 +66,10 @@ Files can be read using multiple different functions.
 ```Matlab
 fread('file'); %Standard read full file as text
 readaslines('file'); %Turns each file line into a matrix element of strings.
-readtable('file.csv'); %Turns csv/xls file into a table object. Uses first row as identifiers as default and makes data into table object.
+readtable('file.csv'); %Turns csv/xls file into a table object. Uses the first row as identifiers as default and makes data into a table object.
 
 ```
+
+https://www.mathworks.com/help/matlab/file-operations.html
+
+### Syntax and Semantics:
