@@ -58,7 +58,6 @@ However, it's good practice to use an output function such as disp().
 a = 5;
 disp(a); %Output:5
 
-
 ```
 
 Files can be read using multiple different functions.
@@ -71,5 +70,23 @@ readtable('file.csv'); %Turns csv/xls file into a table object. Uses the first r
 ```
 
 https://www.mathworks.com/help/matlab/file-operations.html
+
+###### <ins>Conditionals </ins>
+
+All Matlab if blocks must have a corresponding "end" statement and all conditionals related to the if statement must be before the "end" keyword.
+
+```Matlab
+
+if (a == 1)
+%do this
+
+elseif (a == 2)
+%do that
+
+else
+%do this then that
+
+end
+```
 
 ### Syntax and Semantics:
