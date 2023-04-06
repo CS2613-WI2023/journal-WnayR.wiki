@@ -159,3 +159,11 @@ legend(lines);
 https://www.mathworks.com/help/matlab/ref/plot.html
 
 ### Supported Paradigms
+
+###### <ins>Procedural Programming </ins>
+
+Matlab is mainly used as a procedural programming language in which the user defines a series of steps for the computer to execute. This is usually done by declaring variables with data and calling functions on these variables to achieve a desired result. Your program will typically have a series of functions in which data is manipulated through various operations.
+
+###### <ins>Object Oriented Programming </ins>
+
+Matlab features full support for creating classes and objects that can be used to organize data and solve problems in typical object-oriented ways. Objects can be created with properties and each has its own unique methods which can be called. This can be used to reduce complexity and redundancy in programs. There is also full support for overloading functions and methods for objects like any other object-oriented language.
