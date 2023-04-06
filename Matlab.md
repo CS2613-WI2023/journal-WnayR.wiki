@@ -162,6 +162,10 @@ legend(lines);
 
 https://www.mathworks.com/help/matlab/ref/plot.html
 
+###### <ins>Libraries </ins>
+
+https://www.mathworks.com/help/simulink/slref/librarybrowser.html
+
 ### Supported Paradigms
 
 ###### <ins>Procedural Programming </ins>
