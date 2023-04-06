@@ -90,3 +90,25 @@ end
 ```
 
 ### Data Structures and Libraries:
+
+###### <ins>Matrices </ins>
+
+Typical arrays are not present within Matlab, instead, 1-dimensional arrays are vectors, and multi-dimensional arrays are matrices.
+
+```Matlab
+
+a = [1 2 3 4 5]; %Create 1x5 vector 
+disp(a(2)); %2
+
+a = [ 1 2 3 4 5; 2 3 4 5 6; 3 4 5 6 7; 4 5 6 7 8]; %Create 4x5 Matrix
+disp(a(2,5)); %6
+
+```
+
+If you want to access all elements of a row or column use the symbol ":".
+
+```Matlab
+a = [ 1 2 3 4 5; 2 3 4 5 6; 3 4 5 6 7; 4 5 6 7 8];
+disp(a(:,4); %4,5,6,7
+
+```
