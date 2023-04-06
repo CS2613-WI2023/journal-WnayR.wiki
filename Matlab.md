@@ -177,3 +177,5 @@ Matlab is primarily a programming language that is designed to be used with the 
 https://www.mathworks.com/help/matlab/external-language-interfaces.html
 
 ### Reflection
+
+Matlab's many unique functions dedicated to math, science, and engineering make it a very convenient language to learn. Its relatively simple syntax combined with vast documentation makes it a great and easy language to learn with lots of pre-defined functions that allow you to make the most of what the language was designed for. Few other languages allow the user such ease of access to so many math functions that allow you to seamlessly plot graphs, create charts, and compare data. Since it already interfaces well with many modern programming languages, Matlab serves as a very useful language that can be used by any programmer to easily fulfill their math/science related needs in whatever language they wish.
