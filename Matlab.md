@@ -167,3 +167,13 @@ Matlab is mainly used as a procedural programming language in which the user def
 ###### <ins>Object Oriented Programming </ins>
 
 Matlab features full support for creating classes and objects that can be used to organize data and solve problems in typical object-oriented ways. Objects can be created with properties and each has its own unique methods which can be called. This can be used to reduce complexity and redundancy in programs. There is also full support for overloading functions and methods for objects like any other object-oriented language.
+
+https://www.mathworks.com/help/matlab/matlab_oop/why-use-object-oriented-design.html
+
+### Under the hood
+
+Matlab is primarily a programming language that is designed to be used with the context of math in science in mind. Typical Matlab files are not compiled but instead are just interpreted directly from the source file after removing whitespace and redundant text. Matlab has support for interfacing with a variety of other programming languages such as Java, C++, Python, Fortran, and others. This makes it one of the most versatile languages for easy support to reuse code in other languages. 
+
+https://www.mathworks.com/help/matlab/external-language-interfaces.html
+
+### Reflection
